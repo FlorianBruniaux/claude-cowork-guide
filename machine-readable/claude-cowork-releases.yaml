@@ -2,13 +2,36 @@
 # Source: CHANGELOG.md + Anthropic product announcements
 # Purpose: Track Cowork documentation + product releases
 
-latest: "1.15.0"
-updated: "2026-11-11"
+latest: "1.16.0"
+updated: "2026-12-10"
 
 # ════════════════════════════════════════════════════════════════
 # RELEASES (newest first, condensed highlights only)
 # ════════════════════════════════════════════════════════════════
 releases:
+
+  # ─────────────────────────────────────────────────────────────
+  # 1.16.x Series (December 2026)
+  # ─────────────────────────────────────────────────────────────
+
+  - version: "1.16.0"
+    date: "2026-12-10"
+    highlights:
+      - "⭐ Install as app (24 novembre 2026, bêta, tous plans, macOS et Windows) : un artifact devient une app de bureau avec icône, fenêtre, notifications et accès aux connecteurs"
+      - "⭐ Claude Sheets et Claude Whiteboards en bêta, Claude Dashboards devient Claude Data en disponibilité générale (10 novembre 2026, plans payants, web, desktop, mobile)"
+      - "⭐ Une seule page Plugins pour skills, connecteurs et plugins (Free à Ultra le 20 novembre, Team le 30 novembre, Enterprise le 7 décembre)"
+      - "⭐ Computer use en bêta sur Team et Enterprise (20 novembre 2026), nouveaux projets à fils parallèles (bêta Team et Enterprise), Explore pour les artifacts partagés (bêta)"
+      - "⭐ Plugin Intuit QuickBooks (États-Unis), pièces jointes Gmail, Claude Meetings sur Google Meet (bêta Team et Enterprise), Claude for Outlook en disponibilité générale"
+      - "Desktop : canal de mises à jour Latest, statut d'exécution des tâches planifiées locales, Claude Science intégré à Claude"
+      - "Enterprise : Security Center et gestion centralisée en disponibilité générale, blocage par étiquette Purview, contrôle d'accès mobile, Unified Claude compatible CMEK"
+      - "Connecteurs : compte Microsoft personnel (Outlook.com, Hotmail) sur Free à Ultra, connexion automatique des plugins sur Team et Enterprise, formulaires et tâches de fond MCP"
+      - "Rattrapage : Claude in Chrome en disponibilité générale (26 août), HIPAA pour Cowork local (5 octobre), Cowork en bêta dans Claude for Government (7 juillet), deux failles Desktop et Cowork corrigées (1.3834.0 et 1.15962.0)"
+    breaking:
+      - "Claude Design intégré à Claude : le site claude.ai/design ferme le 14 décembre 2026"
+      - "Sonnet 4.6 quitte le sélecteur de modèles le 8 décembre 2026 (Free à Ultra) : les conversations basculent vers Sonnet 5.5"
+      - "Microsoft 365 : outils d'écriture activés par défaut en « Always ask » à partir du 9 décembre 2026"
+      - "Team : Unified Claude activé par défaut le 1er décembre 2026, l'option « Keep disabled » s'arrête le 1er février 2027"
+      - "Espace Cowork : Ghostscript retiré, liens physiques refusés, push GitHub et npm publish refusés en réseau restreint"
 
   # ─────────────────────────────────────────────────────────────
   # 1.15.x Series (November 2026)
