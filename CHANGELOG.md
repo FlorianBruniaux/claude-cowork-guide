@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Update the French and English scheduled automation workflows for Ultra and cloud-enabled Team and Enterprise plans. Clarify the desktop requirement for local folders, approval behavior, and what can happen to a missed run.
+
 ## [1.16.0] - 2026-12-10
 
 ### Added

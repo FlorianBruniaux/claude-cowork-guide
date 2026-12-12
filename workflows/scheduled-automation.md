@@ -12,7 +12,7 @@ Automatiser vos tâches récurrentes, rapports, compilations, bilans, pour qu'el
 
 ## Prérequis
 
-- Cowork activé (abonnement Pro, Max, Team ou Enterprise)
+- Cowork activé sur un abonnement Pro, Max, Ultra, Team ou Enterprise
 - Comprendre le format CTOC ([Démarrage Étape 5](../guide/01-getting-started.fr.md#étape-5--le-framework-ctoc))
 - Dossiers organisés : séparer les entrées par fréquence (quotidien/, hebdo/, mensuel/)
 
@@ -113,19 +113,17 @@ CONTRAINTES : Syntaxe formules européenne (point-virgule). Comparaison avec le 
 
 ### Deux types de tâches disponibles
 
-**Tâches récurrentes** : s'exécutent automatiquement selon un calendrier. Cadences disponibles : horaire, quotidien, hebdomadaire, jours ouvrables uniquement, ou personnalisé. Après la première exécution, Cowork réécrit automatiquement votre prompt pour l'optimiser.
+**Tâches récurrentes** : s'exécutent automatiquement selon un calendrier, par exemple chaque heure, chaque jour, chaque semaine ou les jours ouvrables.
 
 **Tâches à la demande** : s'exécutent une seule fois quand vous cliquez sur "Exécuter maintenant". Utiles pour des opérations ponctuelles sans vouloir créer un calendrier permanent.
 
 ### Étapes de configuration
 
-1. Ouvrez **Claude Desktop → barre latérale gauche → section Planifié**
-2. Cliquez sur **Nouvelle tâche**
-3. Choisissez le type (récurrente ou à la demande)
-4. Collez votre prompt
-5. Pour une tâche récurrente : définissez la cadence et l'heure
-6. Nommez votre tâche (ex : "Brief matinal", "Bilan lundi")
-7. Activez
+1. Dans la barre latérale de Claude Desktop, ouvrez **Planifié**, puis **Nouvelle tâche**.
+2. Choisissez la configuration manuelle. Donnez un nom à la tâche et collez votre prompt.
+3. Choisissez la cadence (ou une exécution manuelle) et le mode d'approbation proposé.
+4. Pour utiliser les fichiers locaux des exemples ci-dessus, choisissez le dossier de travail. Cette sélection active **Require this computer** lorsque l'accès à l'ordinateur est autorisé.
+5. Enregistrez la tâche.
 
 ### Gestion depuis le sidebar
 
@@ -135,13 +133,13 @@ La section Planifié dans la barre latérale permet de : voir les prochaines ex�
 
 ## Notes importantes
 
-**Fiabilité** : Les tâches planifiées sont en aperçu recherche. Les premières exécutions peuvent parfois être imparfaites. Vérifiez les premières sorties manuellement avant de vous y fier.
+**Fiabilité.** Vérifiez les premières sorties et ajustez les instructions de la tâche si nécessaire.
 
-**Où tourne la tâche (depuis le 6 octobre 2026)** : pour les comptes Pro et Max, les nouvelles tâches planifiées s'exécutent dans le cloud, sur les serveurs d'Anthropic, sans ordinateur allumé (l'option « Only on your computer » n'existe plus). Le mode cloud est encore en bêta sur Team et Enterprise (activé par défaut sur Team, désactivé par défaut sur Enterprise jusqu'à activation par un owner). Claude Desktop doit rester ouvert et connecté uniquement quand une tâche a besoin de vos fichiers locaux ou du navigateur intégré : une session cloud n'accède qu'aux dossiers connectés, et les fichiers qu'elle lit sont traités sur les serveurs d'Anthropic. Les tâches lancées sur votre ordinateur avant le 6 octobre 2026 restent locales : pour celles-ci, Claude Desktop doit être ouvert ET l'ordinateur allumé (pas en veille) au moment prévu. Si l'appareil est en veille ou l'app fermée, la tâche est **ignorée** puis s'exécute automatiquement au réveil. Planifiez en conséquence pour les tâches locales du matin (désactivez la veille automatique si nécessaire).
+**Dans le cloud.** Les tâches planifiées peuvent tourner ordinateur éteint sur Pro, Max et Ultra, ainsi que sur Team et Enterprise si l'organisation a activé Cowork dans le cloud. Anthropic indique que les tâches planifiées déjà créées sur l'ordinateur migrent automatiquement sur les comptes éligibles. [Tâches planifiées dans Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
 
-**Approbation** : quand votre organisation l'autorise, les tâches planifiées créées par Claude utilisent « Automatically approve » par défaut (depuis le 1er octobre 2026) : elles utilisent les outils sans demander et ne s'arrêtent que si quelque chose paraît dangereux. Vérifiez les premières exécutions.
+**Avec votre ordinateur.** Si **Require this computer** est activé, votre ordinateur doit rester éveillé et Claude Desktop ouvert. Une exécution manquée peut démarrer en retard ou être sautée. Une session cloud qui utilise un dossier local connecté ou le navigateur intégré dépend aussi de Claude Desktop ouvert et connecté. Les fichiers locaux qu'elle lit sont traités sur les serveurs d'Anthropic. [Exécutions manquées](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork) · [Accès depuis une session cloud](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile)
 
-**Optimisation automatique du prompt** : Après la première exécution d'une tâche récurrente, Cowork analyse le résultat et réécrit votre prompt pour l'améliorer. Vérifiez le prompt mis à jour dans le sidebar pour confirmer les modifications.
+**Approbation.** Si un outil de connecteur est réglé sur **Always ask** ou soumis à l'approbation de l'organisation, la tâche peut attendre votre réponse ou se terminer sans utiliser l'outil. [Approbations des tâches planifiées](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
 
 **Alternative avancée** : Pour des workflows plus sophistiqués avec conditions et branches, **n8n** (open source, gratuit) peut orchestrer des appels à Claude Desktop avec plus de flexibilité.
 
