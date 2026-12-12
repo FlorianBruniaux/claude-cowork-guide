@@ -1,0 +1,23 @@
+CHANGELOG.md
+  s_5afdbd947f75fb::t_3b9f4f244c4b23 10-13
+workflows/scheduled-automation.md
+  s_5afdbd947f75fb::t_3b9f4f244c4b23 15,116,122-126,136,138,140,142
+workflows/scheduled-automation.en.md
+  s_5afdbd947f75fb::t_3b9f4f244c4b23 15,111,117-121,131,133,135,137
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "60c1adab16046932653f1db0dd0611da230110a6",
+  "prompts": {},
+  "sessions": {
+    "s_5afdbd947f75fb": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26bec-4cae-73d0-83f3-d7906c69eb47",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Florian BRUNIAUX <florian.bruniaux@gmail.com>"
+    }
+  }
+}
