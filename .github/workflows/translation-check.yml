@@ -1,6 +1,7 @@
 name: Translation Sync Check
 
 on:
+  # The repository Actions policy allows push runs only from the repository owner.
   push:
     branches:
       - main
