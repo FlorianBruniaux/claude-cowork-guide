@@ -12,7 +12,7 @@ Automate recurring tasks, reports, compilations, weekly reviews, so they generat
 
 ## Prerequisites
 
-- Cowork active (Pro, Max, Team or Enterprise subscription)
+- Cowork enabled on a Pro, Max, Ultra, Team, or Enterprise plan
 - Familiarity with the CTOC framework ([Getting Started Step 5](../guide/01-getting-started.md#step-5-the-ctoc-framework))
 - Organized input folders: separate by frequency (daily/, weekly/, monthly/)
 
@@ -108,19 +108,17 @@ CONSTRAINTS: US formula syntax (comma separators). Compare with previous month w
 
 ### Two Task Types
 
-**Recurring tasks** : run automatically on a set cadence. Available frequencies: hourly, daily, weekly, weekdays-only, or custom. After the first run, Cowork automatically rewrites your prompt to optimize it based on what it learned.
+**Recurring tasks** run on a schedule, such as hourly, daily, weekly, or on weekdays.
 
 **On-demand tasks** : run once when you click "Run now." Useful for irregular or one-off operations without creating a permanent schedule.
 
 ### Setup Steps
 
-1. Open **Claude Desktop → left sidebar → Scheduled section**
-2. Click **New Task**
-3. Choose the type (recurring or on-demand)
-4. Paste your prompt
-5. For recurring: set the cadence and time
-6. Name your task (e.g., "Morning Brief", "Monday Summary")
-7. Activate
+1. In the Claude Desktop sidebar, open **Scheduled**, then **New task**.
+2. Choose **Set up manually**. Name the task and paste your prompt.
+3. Choose a cadence (or **Manually**) and the available approval mode.
+4. To use the local files in the examples above, choose a working folder. Selecting one turns on **Require this computer** when computer access is enabled.
+5. Save the task.
 
 ### Managing Tasks from the Sidebar
 
@@ -130,13 +128,13 @@ The Scheduled section in the sidebar lets you: view upcoming runs, browse run hi
 
 ## Important Notes
 
-**Reliability**: Check the first few automated outputs manually before relying on them: Scheduled Tasks behavior can vary with complex multi-step workflows.
+**Reliability.** Review the first few outputs and update the task instructions if needed.
 
-**Where the task runs (since October 6, 2026)**: for Pro and Max accounts, new scheduled tasks run in the cloud, on Anthropic servers, with no computer switched on (the "Only on your computer" option no longer exists). Cloud mode on Team and Enterprise is still in beta (on by default for Team, off by default for Enterprise until an owner enables it). Claude Desktop must still be open and online only when a task needs your local files or the built-in browser: a cloud session reaches your folders only for connected folders, and the files it reads are processed on Anthropic servers. Tasks started on your computer before October 6, 2026 stay local: for those, Claude Desktop must be open AND the computer awake (not sleeping) at the scheduled time. If the device is asleep or the app is closed, the task is **skipped** and runs automatically when the device wakes. Plan accordingly for early-morning schedules on local tasks (disable auto-sleep if needed).
+**In the cloud.** Scheduled tasks can run with your computer off on Pro, Max, and Ultra, and on Team and Enterprise when the organization enables Cowork in the cloud. Anthropic says existing schedules created on your computer move to the cloud automatically on eligible accounts. [Scheduled tasks in Cowork](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
 
-**Approval**: when your organization allows it, scheduled tasks created by Claude use "Automatically approve" by default (since October 1, 2026): they use tools without asking and only stop if something looks dangerous. Check the first runs.
+**With your computer.** When **Require this computer** is on, keep the computer awake and Claude Desktop open. A missed run can start late or be skipped. A cloud session using a connected local folder or the built-in browser also needs Claude Desktop open and online. Anthropic's servers process the local files the cloud session reads. [Missed runs](https://academy.claude.com/tutorials/delegating-and-scheduling-tasks-in-claude-cowork) · [Access from a cloud session](https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile)
 
-**Automatic prompt optimization**: After a recurring task's first run, Cowork analyzes the output and rewrites your prompt to improve it. Check the updated prompt in the sidebar to confirm the changes.
+**Approvals.** If a connector tool is set to **Always ask** or requires organization approval, the task can wait for your response or finish without using the tool. [Approvals in scheduled tasks](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork)
 
 **Advanced alternative**: For more sophisticated workflows with conditions and branching logic, **n8n** (open source, free) can orchestrate calls to Claude Desktop with greater flexibility.
 
